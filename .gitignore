@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+sbom-cyclonedx.json
+sbom-spdx.json
+sbom-report.json
+sbom-report.md
